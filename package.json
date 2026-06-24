@@ -1,0 +1,22 @@
+{
+  "name": "mid-fullstack-interview-test",
+  "version": "1.0.0",
+  "description": "15-minute live coding test for Mid Fullstack Developer candidates: refactor a messy order total function.",
+  "main": "src/orderTotal.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/demo.js"
+  },
+  "keywords": [
+    "live-coding",
+    "javascript",
+    "refactoring",
+    "interview",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
